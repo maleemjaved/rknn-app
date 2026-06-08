@@ -1,0 +1,18 @@
+[project]
+authors = [{ name = "maleemjaved", email = "aleemjaved1995@gmail.com" }]
+dependencies = []
+name = "rknn-app"
+requires-python = "~=3.12.0"
+version = "0.1.0"
+
+[build-system]
+build-backend = "hatchling.build"
+requires = ["hatchling"]
+
+[tool.pixi.workspace]
+channels = ["conda-forge"]
+platforms = ["linux-aarch64"]
+
+[tool.pixi.pypi-dependencies]
+rknn_app = { path = ".", editable = true }
+rknn-toolkit2 = { path = "./deps/rknn_toolkit2-2.3.2-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl" }
