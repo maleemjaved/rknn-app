@@ -16,3 +16,9 @@ platforms = ["linux-aarch64"]
 [tool.pixi.pypi-dependencies]
 rknn_app = { path = ".", editable = true }
 rknn-toolkit2 = { path = "./deps/rknn_toolkit2-2.3.2-cp312-cp312-manylinux_2_17_aarch64.manylinux2014_aarch64.whl" }
+
+[tool.pixi.dependencies]
+setuptools = "<81"
+
+[tool.pixi.tasks]
+main = "python $PIXI_PROJECT_ROOT/src/rknn_app/main.py"
